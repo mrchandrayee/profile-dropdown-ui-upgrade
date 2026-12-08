@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f6fb">
+<title>Profile Dropdown UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>PROFILE DROPDOWN<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <div class="comparison-head">
+    <h2>BASIC PROFILE DROPDOWN</h2>
+    <h2>PREMIUM PROFILE DROPDOWN</h2>
+  </div>
+
+  <div class="comparison">
+    <section class="demo basic-demo" aria-label="Basic profile dropdown example">
+      <div class="topbar">
+        <span class="brand-mark">DESIGNHUB</span>
+        <button class="avatar-button" aria-label="John Carter profile" aria-expanded="true">
+          <span class="avatar">JC</span>
+        </button>
+      </div>
+      <nav class="menu basic-menu" aria-label="Basic profile menu">
+        <button class="menu-item active" data-item="Profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"/></svg><span>Profile</span></button>
+        <button class="menu-item" data-item="Community"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.3-3.7 2.5-5.8 6.5-5.8s6.2 2.1 6.5 5.8M16 5a3.5 3.5 0 0 1 0 6.8M17 14.5c2.7.5 4.2 2.3 4.5 5.5"/></svg><span>Community</span><b class="count">15</b></button>
+        <button class="menu-item" data-item="Subscription"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Subscription</span><b class="pro">PRO</b></button>
+        <button class="menu-item" data-item="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.1 1.8-1.8 3.1-2.1-.5a8 8 0 0 1-1.6.9l-.7 2.1h-3.6l-.7-2.1a8 8 0 0 1-1.6-.9l-2.1.5-1.8-3.1 1.1-1.8a8 8 0 0 1 0-1.9l-1.1-1.8 1.8-3.1 2.1.5a8 8 0 0 1 1.6-.9l.7-2.1h3.6l.7 2.1a8 8 0 0 1 1.6.9l2.1-.5 1.8 3.1-1.1 1.8a8 8 0 0 1-.1 1.9Z" transform="translate(0 -1) scale(1 .96)"/></svg><span>Settings</span></button>
+        <div class="menu-divider"></div>
+        <button class="menu-item" data-item="Help Center"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.3 2c-1.2 1-1.8 1.3-1.8 2.7M12 17.2v.1"/></svg><span>Help Center</span></button>
+        <button class="menu-item" data-item="Sign Out"><svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Sign Out</span></button>
+      </nav>
+    </section>
+
+    <section class="demo premium-demo" aria-label="Premium profile dropdown example">
+      <div class="topbar">
+        <span class="brand-mark">DESIGNHUB</span>
+        <div class="profile-wrap">
+          <div class="user-tooltip"><strong>John Carter</strong><span>john@designhub.com</span></div>
+          <button class="avatar-button" aria-label="John Carter profile" aria-expanded="true">
+            <span class="avatar">JC</span>
+          </button>
+        </div>
+      </div>
+      <nav class="menu premium-menu" aria-label="Premium profile menu">
+        <button class="menu-item" data-item="Profile"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"/></svg><span>Profile</span><i class="chevron"></i></button>
+        <button class="menu-item" data-item="Community"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.3-3.7 2.5-5.8 6.5-5.8s6.2 2.1 6.5 5.8M16 5a3.5 3.5 0 0 1 0 6.8M17 14.5c2.7.5 4.2 2.3 4.5 5.5"/></svg><span>Community</span><b class="count">15</b><i class="chevron"></i></button>
+        <button class="menu-item" data-item="Subscription"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Subscription</span><b class="pro">PRO</b><i class="chevron"></i></button>
+        <button class="menu-item" data-item="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.1 1.8-1.8 3.1-2.1-.5a8 8 0 0 1-1.6.9l-.7 2.1h-3.6l-.7-2.1a8 8 0 0 1-1.6-.9l-2.1.5-1.8-3.1 1.1-1.8a8 8 0 0 1 0-1.9l-1.1-1.8 1.8-3.1 2.1.5a8 8 0 0 1 1.6-.9l.7-2.1h3.6l.7 2.1a8 8 0 0 1 1.6.9l2.1-.5 1.8 3.1-1.1 1.8a8 8 0 0 1-.1 1.9Z" transform="translate(0 -1) scale(1 .96)"/></svg><span>Settings</span><i class="chevron"></i></button>
+        <div class="menu-divider"></div>
+        <button class="menu-item" data-item="Help Center"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.3 2c-1.2 1-1.8 1.3-1.8 2.7M12 17.2v.1"/></svg><span>Help Center</span><i class="chevron"></i></button>
+        <button class="menu-item" data-item="Sign Out"><svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Sign Out</span><i class="chevron"></i></button>
+      </nav>
+    </section>
+  </div>
+  <p class="interaction-note" role="status">Select any menu item to preview its active state.</p>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
